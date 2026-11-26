@@ -1,0 +1,772 @@
+model,pretrained,dataset,class_id,class_name,mask_ap
+YOLO11n-seg,PRETRAINED,official_test,1,backpack,0.010781077668070793
+YOLO11n-seg,PRETRAINED,official_test,2,bed,0.2660551369190216
+YOLO11n-seg,PRETRAINED,official_test,3,blanket,0.012673267163336277
+YOLO11n-seg,PRETRAINED,official_test,4,book,0.06573808193206787
+YOLO11n-seg,PRETRAINED,official_test,5,bottle,0.16362851858139038
+YOLO11n-seg,PRETRAINED,official_test,6,bowl,0.1151605024933815
+YOLO11n-seg,PRETRAINED,official_test,7,box,0.0
+YOLO11n-seg,PRETRAINED,official_test,8,cabinet-merged,0.00022786372574046254
+YOLO11n-seg,PRETRAINED,official_test,9,cardboard,0.0
+YOLO11n-seg,PRETRAINED,official_test,10,ceiling-merged,0.18069839477539062
+YOLO11n-seg,PRETRAINED,official_test,11,cell phone,0.07267654687166214
+YOLO11n-seg,PRETRAINED,official_test,12,chair,0.2327089011669159
+YOLO11n-seg,PRETRAINED,official_test,13,clock,0.18019801378250122
+YOLO11n-seg,PRETRAINED,official_test,14,couch,0.10612524300813675
+YOLO11n-seg,PRETRAINED,official_test,15,counter,0.010683713480830193
+YOLO11n-seg,PRETRAINED,official_test,16,cup,0.15767650306224823
+YOLO11n-seg,PRETRAINED,official_test,17,curtain,0.0
+YOLO11n-seg,PRETRAINED,official_test,18,dining table,0.033951710909605026
+YOLO11n-seg,PRETRAINED,official_test,19,door-stuff,0.016291042789816856
+YOLO11n-seg,PRETRAINED,official_test,20,fire-extinguisher,0.25794553756713867
+YOLO11n-seg,PRETRAINED,official_test,21,floor-other-merged,0.17856217920780182
+YOLO11n-seg,PRETRAINED,official_test,22,floor-wood,0.16066110134124756
+YOLO11n-seg,PRETRAINED,official_test,23,flower,0.0
+YOLO11n-seg,PRETRAINED,official_test,24,food-other-merged,0.2352595329284668
+YOLO11n-seg,PRETRAINED,official_test,25,fork,0.0
+YOLO11n-seg,PRETRAINED,official_test,26,hair drier,0.0
+YOLO11n-seg,PRETRAINED,official_test,27,handbag,0.0019801980815827847
+YOLO11n-seg,PRETRAINED,official_test,28,keyboard,0.11881188303232193
+YOLO11n-seg,PRETRAINED,official_test,29,knife,0.0089108906686306
+YOLO11n-seg,PRETRAINED,official_test,30,laptop,0.2646949291229248
+YOLO11n-seg,PRETRAINED,official_test,31,light,0.0
+YOLO11n-seg,PRETRAINED,official_test,32,microwave,0.0
+YOLO11n-seg,PRETRAINED,official_test,33,mirror-stuff,0.0
+YOLO11n-seg,PRETRAINED,official_test,34,mouse,0.0
+YOLO11n-seg,PRETRAINED,official_test,35,oven,0.04752475395798683
+YOLO11n-seg,PRETRAINED,official_test,36,pan,0.17470473051071167
+YOLO11n-seg,PRETRAINED,official_test,37,paper,0.0
+YOLO11n-seg,PRETRAINED,official_test,38,paper-merged,0.0
+YOLO11n-seg,PRETRAINED,official_test,39,person,0.29805827140808105
+YOLO11n-seg,PRETRAINED,official_test,40,pillow,0.07867895811796188
+YOLO11n-seg,PRETRAINED,official_test,41,plate,0.06523232161998749
+YOLO11n-seg,PRETRAINED,official_test,42,plug,0.02148193120956421
+YOLO11n-seg,PRETRAINED,official_test,43,potted plant,0.2656526267528534
+YOLO11n-seg,PRETRAINED,official_test,44,refrigerator,0.0
+YOLO11n-seg,PRETRAINED,official_test,45,remote,-1.0
+YOLO11n-seg,PRETRAINED,official_test,46,rug-merged,0.003960396163165569
+YOLO11n-seg,PRETRAINED,official_test,47,scissor,0.0
+YOLO11n-seg,PRETRAINED,official_test,48,scissors,0.0
+YOLO11n-seg,PRETRAINED,official_test,50,sink,0.10998349636793137
+YOLO11n-seg,PRETRAINED,official_test,51,spoon,0.008547002449631691
+YOLO11n-seg,PRETRAINED,official_test,52,st-,-1.0
+YOLO11n-seg,PRETRAINED,official_test,53,stairs,0.14042432606220245
+YOLO11n-seg,PRETRAINED,official_test,54,stove-merged,0.08031770586967468
+YOLO11n-seg,PRETRAINED,official_test,55,table-merged,0.08283375948667526
+YOLO11n-seg,PRETRAINED,official_test,56,teddy bear,0.0
+YOLO11n-seg,PRETRAINED,official_test,57,toaster,0.0
+YOLO11n-seg,PRETRAINED,official_test,58,toilet,0.24801979959011078
+YOLO11n-seg,PRETRAINED,official_test,59,toothbrush,0.0
+YOLO11n-seg,PRETRAINED,official_test,60,towel,0.0
+YOLO11n-seg,PRETRAINED,official_test,61,toy,0.02530127763748169
+YOLO11n-seg,PRETRAINED,official_test,62,trash-bin,0.002451673848554492
+YOLO11n-seg,PRETRAINED,official_test,63,tree-merged,-1.0
+YOLO11n-seg,PRETRAINED,official_test,64,tv,0.12108544260263443
+YOLO11n-seg,PRETRAINED,official_test,65,vase,0.03087043948471546
+YOLO11n-seg,PRETRAINED,official_test,66,wall,-1.0
+YOLO11n-seg,PRETRAINED,official_test,67,wall-brick,0.0
+YOLO11n-seg,PRETRAINED,official_test,68,wall-other-merged,0.11124399304389954
+YOLO11n-seg,PRETRAINED,official_test,69,wall-stone,0.0
+YOLO11n-seg,PRETRAINED,official_test,70,wall-tile,0.0
+YOLO11n-seg,PRETRAINED,official_test,71,wall-wood,0.0002763067022897303
+YOLO11n-seg,PRETRAINED,official_test,72,wallet,0.5788583755493164
+YOLO11n-seg,PRETRAINED,official_test,73,window-blind,0.04982500150799751
+YOLO11n-seg,PRETRAINED,official_test,74,window-other,0.01650160923600197
+YOLO11n-seg,SCRATCH,official_test,1,backpack,0.0
+YOLO11n-seg,SCRATCH,official_test,2,bed,0.0
+YOLO11n-seg,SCRATCH,official_test,3,blanket,0.0
+YOLO11n-seg,SCRATCH,official_test,4,book,0.0
+YOLO11n-seg,SCRATCH,official_test,5,bottle,0.0
+YOLO11n-seg,SCRATCH,official_test,6,bowl,0.0
+YOLO11n-seg,SCRATCH,official_test,7,box,0.0
+YOLO11n-seg,SCRATCH,official_test,8,cabinet-merged,0.0
+YOLO11n-seg,SCRATCH,official_test,9,cardboard,0.0
+YOLO11n-seg,SCRATCH,official_test,10,ceiling-merged,0.0
+YOLO11n-seg,SCRATCH,official_test,11,cell phone,0.0
+YOLO11n-seg,SCRATCH,official_test,12,chair,3.7913123378530145e-05
+YOLO11n-seg,SCRATCH,official_test,13,clock,0.0
+YOLO11n-seg,SCRATCH,official_test,14,couch,0.0
+YOLO11n-seg,SCRATCH,official_test,15,counter,0.0
+YOLO11n-seg,SCRATCH,official_test,16,cup,0.0
+YOLO11n-seg,SCRATCH,official_test,17,curtain,0.0
+YOLO11n-seg,SCRATCH,official_test,18,dining table,0.0
+YOLO11n-seg,SCRATCH,official_test,19,door-stuff,0.0
+YOLO11n-seg,SCRATCH,official_test,20,fire-extinguisher,0.0
+YOLO11n-seg,SCRATCH,official_test,21,floor-other-merged,0.0
+YOLO11n-seg,SCRATCH,official_test,22,floor-wood,0.0
+YOLO11n-seg,SCRATCH,official_test,23,flower,0.0
+YOLO11n-seg,SCRATCH,official_test,24,food-other-merged,2.4304443286382593e-05
+YOLO11n-seg,SCRATCH,official_test,25,fork,0.0
+YOLO11n-seg,SCRATCH,official_test,26,hair drier,0.0
+YOLO11n-seg,SCRATCH,official_test,27,handbag,0.0
+YOLO11n-seg,SCRATCH,official_test,28,keyboard,0.0
+YOLO11n-seg,SCRATCH,official_test,29,knife,0.0
+YOLO11n-seg,SCRATCH,official_test,30,laptop,0.0
+YOLO11n-seg,SCRATCH,official_test,31,light,0.0
+YOLO11n-seg,SCRATCH,official_test,32,microwave,0.0
+YOLO11n-seg,SCRATCH,official_test,33,mirror-stuff,0.0
+YOLO11n-seg,SCRATCH,official_test,34,mouse,0.0
+YOLO11n-seg,SCRATCH,official_test,35,oven,0.0
+YOLO11n-seg,SCRATCH,official_test,36,pan,0.0
+YOLO11n-seg,SCRATCH,official_test,37,paper,0.0
+YOLO11n-seg,SCRATCH,official_test,38,paper-merged,0.0
+YOLO11n-seg,SCRATCH,official_test,39,person,2.4446890165563673e-06
+YOLO11n-seg,SCRATCH,official_test,40,pillow,0.0
+YOLO11n-seg,SCRATCH,official_test,41,plate,0.0
+YOLO11n-seg,SCRATCH,official_test,42,plug,0.0
+YOLO11n-seg,SCRATCH,official_test,43,potted plant,0.0
+YOLO11n-seg,SCRATCH,official_test,44,refrigerator,0.0
+YOLO11n-seg,SCRATCH,official_test,45,remote,-1.0
+YOLO11n-seg,SCRATCH,official_test,46,rug-merged,0.0
+YOLO11n-seg,SCRATCH,official_test,47,scissor,0.0
+YOLO11n-seg,SCRATCH,official_test,48,scissors,0.0
+YOLO11n-seg,SCRATCH,official_test,49,shelf,-1.0
+YOLO11n-seg,SCRATCH,official_test,50,sink,0.0
+YOLO11n-seg,SCRATCH,official_test,51,spoon,0.0
+YOLO11n-seg,SCRATCH,official_test,52,st-,-1.0
+YOLO11n-seg,SCRATCH,official_test,53,stairs,0.0
+YOLO11n-seg,SCRATCH,official_test,54,stove-merged,0.0
+YOLO11n-seg,SCRATCH,official_test,55,table-merged,0.0
+YOLO11n-seg,SCRATCH,official_test,56,teddy bear,0.0
+YOLO11n-seg,SCRATCH,official_test,57,toaster,0.0
+YOLO11n-seg,SCRATCH,official_test,58,toilet,0.0
+YOLO11n-seg,SCRATCH,official_test,59,toothbrush,0.0
+YOLO11n-seg,SCRATCH,official_test,60,towel,0.0
+YOLO11n-seg,SCRATCH,official_test,61,toy,0.0
+YOLO11n-seg,SCRATCH,official_test,62,trash-bin,0.0
+YOLO11n-seg,SCRATCH,official_test,64,tv,0.0
+YOLO11n-seg,SCRATCH,official_test,65,vase,0.0
+YOLO11n-seg,SCRATCH,official_test,67,wall-brick,0.0003094059356953949
+YOLO11n-seg,SCRATCH,official_test,68,wall-other-merged,0.00012887432239949703
+YOLO11n-seg,SCRATCH,official_test,69,wall-stone,0.0
+YOLO11n-seg,SCRATCH,official_test,70,wall-tile,0.0
+YOLO11n-seg,SCRATCH,official_test,71,wall-wood,0.0
+YOLO11n-seg,SCRATCH,official_test,72,wallet,0.0
+YOLO11n-seg,SCRATCH,official_test,73,window-blind,0.0
+YOLO11n-seg,SCRATCH,official_test,74,window-other,0.0
+YOLO11n-seg,PRETRAINED,custom_test,1,backpack,0.0
+YOLO11n-seg,PRETRAINED,custom_test,2,bed,0.039138030260801315
+YOLO11n-seg,PRETRAINED,custom_test,3,blanket,0.0
+YOLO11n-seg,PRETRAINED,custom_test,4,book,0.019421173259615898
+YOLO11n-seg,PRETRAINED,custom_test,5,bottle,0.10248326510190964
+YOLO11n-seg,PRETRAINED,custom_test,6,bowl,-1.0
+YOLO11n-seg,PRETRAINED,custom_test,7,box,0.04900990054011345
+YOLO11n-seg,PRETRAINED,custom_test,8,cabinet-merged,0.012466246262192726
+YOLO11n-seg,PRETRAINED,custom_test,9,cardboard,-1.0
+YOLO11n-seg,PRETRAINED,custom_test,10,ceiling-merged,1.0
+YOLO11n-seg,PRETRAINED,custom_test,12,chair,0.1069234162569046
+YOLO11n-seg,PRETRAINED,custom_test,13,clock,0.302970290184021
+YOLO11n-seg,PRETRAINED,custom_test,14,couch,-1.0
+YOLO11n-seg,PRETRAINED,custom_test,15,counter,0.0
+YOLO11n-seg,PRETRAINED,custom_test,16,cup,0.0
+YOLO11n-seg,PRETRAINED,custom_test,17,curtain,0.0
+YOLO11n-seg,PRETRAINED,custom_test,18,dining table,-1.0
+YOLO11n-seg,PRETRAINED,custom_test,19,door-stuff,0.004950494971126318
+YOLO11n-seg,PRETRAINED,custom_test,20,fire-extinguisher,-1.0
+YOLO11n-seg,PRETRAINED,custom_test,21,floor-other-merged,0.10000000149011612
+YOLO11n-seg,PRETRAINED,custom_test,22,floor-wood,-1.0
+YOLO11n-seg,PRETRAINED,custom_test,23,flower,0.0
+YOLO11n-seg,PRETRAINED,custom_test,24,food-other-merged,0.0
+YOLO11n-seg,PRETRAINED,custom_test,27,handbag,0.0
+YOLO11n-seg,PRETRAINED,custom_test,28,keyboard,0.0
+YOLO11n-seg,PRETRAINED,custom_test,30,laptop,0.38960397243499756
+YOLO11n-seg,PRETRAINED,custom_test,31,light,0.0
+YOLO11n-seg,PRETRAINED,custom_test,32,microwave,0.0
+YOLO11n-seg,PRETRAINED,custom_test,33,mirror-stuff,0.0
+YOLO11n-seg,PRETRAINED,custom_test,34,mouse,0.0
+YOLO11n-seg,PRETRAINED,custom_test,36,pan,0.0
+YOLO11n-seg,PRETRAINED,custom_test,37,paper,-1.0
+YOLO11n-seg,PRETRAINED,custom_test,38,paper-merged,-1.0
+YOLO11n-seg,PRETRAINED,custom_test,39,person,-1.0
+YOLO11n-seg,PRETRAINED,custom_test,40,pillow,0.04021206125617027
+YOLO11n-seg,PRETRAINED,custom_test,41,plate,0.0
+YOLO11n-seg,PRETRAINED,custom_test,42,plug,-1.0
+YOLO11n-seg,PRETRAINED,custom_test,43,potted plant,-1.0
+YOLO11n-seg,PRETRAINED,custom_test,44,refrigerator,0.0
+YOLO11n-seg,PRETRAINED,custom_test,45,remote,-1.0
+YOLO11n-seg,PRETRAINED,custom_test,46,rug-merged,0.0
+YOLO11n-seg,PRETRAINED,custom_test,49,shelf,0.0
+YOLO11n-seg,PRETRAINED,custom_test,50,sink,0.5980197787284851
+YOLO11n-seg,PRETRAINED,custom_test,51,spoon,0.0
+YOLO11n-seg,PRETRAINED,custom_test,52,st-,-1.0
+YOLO11n-seg,PRETRAINED,custom_test,53,stairs,-1.0
+YOLO11n-seg,PRETRAINED,custom_test,54,stove-merged,-1.0
+YOLO11n-seg,PRETRAINED,custom_test,55,table-merged,0.03793808072805405
+YOLO11n-seg,PRETRAINED,custom_test,57,toaster,0.0
+YOLO11n-seg,PRETRAINED,custom_test,58,toilet,0.0
+YOLO11n-seg,PRETRAINED,custom_test,60,towel,0.0
+YOLO11n-seg,PRETRAINED,custom_test,61,toy,-1.0
+YOLO11n-seg,PRETRAINED,custom_test,62,trash-bin,0.12455445528030396
+YOLO11n-seg,PRETRAINED,custom_test,64,tv,-1.0
+YOLO11n-seg,PRETRAINED,custom_test,66,wall,0.0
+YOLO11n-seg,PRETRAINED,custom_test,67,wall-brick,-1.0
+YOLO11n-seg,PRETRAINED,custom_test,68,wall-other-merged,-1.0
+YOLO11n-seg,PRETRAINED,custom_test,69,wall-stone,-1.0
+YOLO11n-seg,PRETRAINED,custom_test,70,wall-tile,0.0
+YOLO11n-seg,PRETRAINED,custom_test,71,wall-wood,-1.0
+YOLO11n-seg,PRETRAINED,custom_test,72,wallet,0.0
+YOLO11n-seg,PRETRAINED,custom_test,73,window-blind,0.0
+YOLO11n-seg,PRETRAINED,custom_test,74,window-other,0.1896340548992157
+YOLO11n-seg,SCRATCH,custom_test,1,backpack,0.0
+YOLO11n-seg,SCRATCH,custom_test,2,bed,0.0
+YOLO11n-seg,SCRATCH,custom_test,3,blanket,0.0
+YOLO11n-seg,SCRATCH,custom_test,4,book,0.0
+YOLO11n-seg,SCRATCH,custom_test,5,bottle,0.0
+YOLO11n-seg,SCRATCH,custom_test,7,box,0.0
+YOLO11n-seg,SCRATCH,custom_test,8,cabinet-merged,0.0
+YOLO11n-seg,SCRATCH,custom_test,10,ceiling-merged,0.0
+YOLO11n-seg,SCRATCH,custom_test,12,chair,0.0
+YOLO11n-seg,SCRATCH,custom_test,13,clock,0.0
+YOLO11n-seg,SCRATCH,custom_test,15,counter,0.0
+YOLO11n-seg,SCRATCH,custom_test,16,cup,0.0
+YOLO11n-seg,SCRATCH,custom_test,17,curtain,0.0
+YOLO11n-seg,SCRATCH,custom_test,19,door-stuff,0.0
+YOLO11n-seg,SCRATCH,custom_test,20,fire-extinguisher,-1.0
+YOLO11n-seg,SCRATCH,custom_test,21,floor-other-merged,0.0
+YOLO11n-seg,SCRATCH,custom_test,22,floor-wood,-1.0
+YOLO11n-seg,SCRATCH,custom_test,23,flower,0.0
+YOLO11n-seg,SCRATCH,custom_test,24,food-other-merged,0.0
+YOLO11n-seg,SCRATCH,custom_test,26,hair drier,-1.0
+YOLO11n-seg,SCRATCH,custom_test,27,handbag,0.0
+YOLO11n-seg,SCRATCH,custom_test,28,keyboard,0.0
+YOLO11n-seg,SCRATCH,custom_test,30,laptop,0.0
+YOLO11n-seg,SCRATCH,custom_test,31,light,0.0
+YOLO11n-seg,SCRATCH,custom_test,32,microwave,0.0
+YOLO11n-seg,SCRATCH,custom_test,33,mirror-stuff,0.0
+YOLO11n-seg,SCRATCH,custom_test,34,mouse,0.0
+YOLO11n-seg,SCRATCH,custom_test,36,pan,0.0
+YOLO11n-seg,SCRATCH,custom_test,39,person,-1.0
+YOLO11n-seg,SCRATCH,custom_test,40,pillow,0.0
+YOLO11n-seg,SCRATCH,custom_test,41,plate,0.0
+YOLO11n-seg,SCRATCH,custom_test,43,potted plant,-1.0
+YOLO11n-seg,SCRATCH,custom_test,44,refrigerator,0.0
+YOLO11n-seg,SCRATCH,custom_test,46,rug-merged,0.0
+YOLO11n-seg,SCRATCH,custom_test,49,shelf,0.0
+YOLO11n-seg,SCRATCH,custom_test,50,sink,0.0
+YOLO11n-seg,SCRATCH,custom_test,51,spoon,0.0
+YOLO11n-seg,SCRATCH,custom_test,53,stairs,-1.0
+YOLO11n-seg,SCRATCH,custom_test,54,stove-merged,-1.0
+YOLO11n-seg,SCRATCH,custom_test,55,table-merged,0.0
+YOLO11n-seg,SCRATCH,custom_test,57,toaster,0.0
+YOLO11n-seg,SCRATCH,custom_test,58,toilet,0.0
+YOLO11n-seg,SCRATCH,custom_test,60,towel,0.0
+YOLO11n-seg,SCRATCH,custom_test,61,toy,-1.0
+YOLO11n-seg,SCRATCH,custom_test,62,trash-bin,0.0
+YOLO11n-seg,SCRATCH,custom_test,64,tv,-1.0
+YOLO11n-seg,SCRATCH,custom_test,66,wall,0.0
+YOLO11n-seg,SCRATCH,custom_test,68,wall-other-merged,-1.0
+YOLO11n-seg,SCRATCH,custom_test,70,wall-tile,0.0
+YOLO11n-seg,SCRATCH,custom_test,71,wall-wood,-1.0
+YOLO11n-seg,SCRATCH,custom_test,72,wallet,0.0
+YOLO11n-seg,SCRATCH,custom_test,73,window-blind,0.0
+YOLO11n-seg,SCRATCH,custom_test,74,window-other,0.0
+Mask R-CNN,PRETRAINED,official_test,1,backpack,0.01425742544233799
+Mask R-CNN,PRETRAINED,official_test,2,bed,0.09552668035030365
+Mask R-CNN,PRETRAINED,official_test,3,blanket,0.0025735923554748297
+Mask R-CNN,PRETRAINED,official_test,4,book,0.02046479657292366
+Mask R-CNN,PRETRAINED,official_test,5,bottle,0.1298736184835434
+Mask R-CNN,PRETRAINED,official_test,6,bowl,0.11506953090429306
+Mask R-CNN,PRETRAINED,official_test,7,box,0.0009696969646029174
+Mask R-CNN,PRETRAINED,official_test,8,cabinet-merged,0.04902104288339615
+Mask R-CNN,PRETRAINED,official_test,9,cardboard,0.0
+Mask R-CNN,PRETRAINED,official_test,10,ceiling-merged,0.21566137671470642
+Mask R-CNN,PRETRAINED,official_test,11,cell phone,0.0564732551574707
+Mask R-CNN,PRETRAINED,official_test,12,chair,0.10632334649562836
+Mask R-CNN,PRETRAINED,official_test,13,clock,0.0
+Mask R-CNN,PRETRAINED,official_test,14,couch,0.0026906428392976522
+Mask R-CNN,PRETRAINED,official_test,15,counter,0.0502949059009552
+Mask R-CNN,PRETRAINED,official_test,16,cup,0.03647269681096077
+Mask R-CNN,PRETRAINED,official_test,17,curtain,0.012376237660646439
+Mask R-CNN,PRETRAINED,official_test,18,dining table,0.0
+Mask R-CNN,PRETRAINED,official_test,19,door-stuff,0.08262797445058823
+Mask R-CNN,PRETRAINED,official_test,20,fire-extinguisher,0.4155115485191345
+Mask R-CNN,PRETRAINED,official_test,21,floor-other-merged,0.15622937679290771
+Mask R-CNN,PRETRAINED,official_test,22,floor-wood,0.1750733107328415
+Mask R-CNN,PRETRAINED,official_test,23,flower,0.0
+Mask R-CNN,PRETRAINED,official_test,24,food-other-merged,0.23277269303798676
+Mask R-CNN,PRETRAINED,official_test,25,fork,0.0
+Mask R-CNN,PRETRAINED,official_test,26,hair drier,0.0
+Mask R-CNN,PRETRAINED,official_test,27,handbag,0.0004472174041438848
+Mask R-CNN,PRETRAINED,official_test,28,keyboard,0.0
+Mask R-CNN,PRETRAINED,official_test,29,knife,8.027829608181491e-05
+Mask R-CNN,PRETRAINED,official_test,30,laptop,0.11637775599956512
+Mask R-CNN,PRETRAINED,official_test,31,light,0.030425967648625374
+Mask R-CNN,PRETRAINED,official_test,32,microwave,0.0
+Mask R-CNN,PRETRAINED,official_test,33,mirror-stuff,0.010919502004981041
+Mask R-CNN,PRETRAINED,official_test,34,mouse,0.0
+Mask R-CNN,PRETRAINED,official_test,35,oven,0.0
+Mask R-CNN,PRETRAINED,official_test,36,pan,0.19361691176891327
+Mask R-CNN,PRETRAINED,official_test,37,paper,0.008534250780940056
+Mask R-CNN,PRETRAINED,official_test,38,paper-merged,0.0
+Mask R-CNN,PRETRAINED,official_test,39,person,0.1789686232805252
+Mask R-CNN,PRETRAINED,official_test,40,pillow,0.028737105429172516
+Mask R-CNN,PRETRAINED,official_test,41,plate,0.036753516644239426
+Mask R-CNN,PRETRAINED,official_test,42,plug,0.0064223152585327625
+Mask R-CNN,PRETRAINED,official_test,43,potted plant,0.2373780757188797
+Mask R-CNN,PRETRAINED,official_test,44,refrigerator,0.0
+Mask R-CNN,PRETRAINED,official_test,45,remote,-1.0
+Mask R-CNN,PRETRAINED,official_test,46,rug-merged,0.004531652666628361
+Mask R-CNN,PRETRAINED,official_test,47,scissor,0.0
+Mask R-CNN,PRETRAINED,official_test,48,scissors,0.0
+Mask R-CNN,PRETRAINED,official_test,49,shelf,-1.0
+Mask R-CNN,PRETRAINED,official_test,50,sink,0.002753913402557373
+Mask R-CNN,PRETRAINED,official_test,51,spoon,0.013067063875496387
+Mask R-CNN,PRETRAINED,official_test,52,st-,-1.0
+Mask R-CNN,PRETRAINED,official_test,53,stairs,0.14238271117210388
+Mask R-CNN,PRETRAINED,official_test,54,stove-merged,0.05445420369505882
+Mask R-CNN,PRETRAINED,official_test,55,table-merged,0.034504715353250504
+Mask R-CNN,PRETRAINED,official_test,56,teddy bear,0.0
+Mask R-CNN,PRETRAINED,official_test,57,toaster,0.0
+Mask R-CNN,PRETRAINED,official_test,58,toilet,0.0
+Mask R-CNN,PRETRAINED,official_test,59,toothbrush,0.0
+Mask R-CNN,PRETRAINED,official_test,60,towel,0.002445668214932084
+Mask R-CNN,PRETRAINED,official_test,61,toy,0.018879443407058716
+Mask R-CNN,PRETRAINED,official_test,62,trash-bin,0.025814127177000046
+Mask R-CNN,PRETRAINED,official_test,63,tree-merged,-1.0
+Mask R-CNN,PRETRAINED,official_test,64,tv,0.0
+Mask R-CNN,PRETRAINED,official_test,65,vase,0.0
+Mask R-CNN,PRETRAINED,official_test,66,wall,-1.0
+Mask R-CNN,PRETRAINED,official_test,67,wall-brick,0.10504481941461563
+Mask R-CNN,PRETRAINED,official_test,68,wall-other-merged,0.14838336408138275
+Mask R-CNN,PRETRAINED,official_test,69,wall-stone,0.0
+Mask R-CNN,PRETRAINED,official_test,70,wall-tile,0.0279188584536314
+Mask R-CNN,PRETRAINED,official_test,71,wall-wood,0.0015728739090263844
+Mask R-CNN,PRETRAINED,official_test,72,wallet,0.5247839093208313
+Mask R-CNN,PRETRAINED,official_test,73,window-blind,0.07277575880289078
+Mask R-CNN,PRETRAINED,official_test,74,window-other,0.10989245772361755
+Mask R-CNN,PRETRAINED,custom_test,1,backpack,0.050495050847530365
+Mask R-CNN,PRETRAINED,custom_test,2,bed,8.137799886753783e-05
+Mask R-CNN,PRETRAINED,custom_test,3,blanket,0.0
+Mask R-CNN,PRETRAINED,custom_test,4,book,0.0
+Mask R-CNN,PRETRAINED,custom_test,5,bottle,0.10031972825527191
+Mask R-CNN,PRETRAINED,custom_test,6,bowl,-1.0
+Mask R-CNN,PRETRAINED,custom_test,7,box,0.05676700919866562
+Mask R-CNN,PRETRAINED,custom_test,8,cabinet-merged,0.13041679561138153
+Mask R-CNN,PRETRAINED,custom_test,9,cardboard,-1.0
+Mask R-CNN,PRETRAINED,custom_test,10,ceiling-merged,0.800000011920929
+Mask R-CNN,PRETRAINED,custom_test,11,cell phone,-1.0
+Mask R-CNN,PRETRAINED,custom_test,12,chair,0.006270627025514841
+Mask R-CNN,PRETRAINED,custom_test,13,clock,0.0
+Mask R-CNN,PRETRAINED,custom_test,14,couch,-1.0
+Mask R-CNN,PRETRAINED,custom_test,15,counter,0.0
+Mask R-CNN,PRETRAINED,custom_test,16,cup,0.03366336598992348
+Mask R-CNN,PRETRAINED,custom_test,17,curtain,0.0
+Mask R-CNN,PRETRAINED,custom_test,18,dining table,-1.0
+Mask R-CNN,PRETRAINED,custom_test,19,door-stuff,0.005198020022362471
+Mask R-CNN,PRETRAINED,custom_test,20,fire-extinguisher,-1.0
+Mask R-CNN,PRETRAINED,custom_test,21,floor-other-merged,0.072727270424366
+Mask R-CNN,PRETRAINED,custom_test,22,floor-wood,-1.0
+Mask R-CNN,PRETRAINED,custom_test,23,flower,0.0
+Mask R-CNN,PRETRAINED,custom_test,24,food-other-merged,0.0
+Mask R-CNN,PRETRAINED,custom_test,25,fork,-1.0
+Mask R-CNN,PRETRAINED,custom_test,27,handbag,0.015841584652662277
+Mask R-CNN,PRETRAINED,custom_test,28,keyboard,0.0
+Mask R-CNN,PRETRAINED,custom_test,29,knife,-1.0
+Mask R-CNN,PRETRAINED,custom_test,30,laptop,0.208095520734787
+Mask R-CNN,PRETRAINED,custom_test,31,light,0.0
+Mask R-CNN,PRETRAINED,custom_test,32,microwave,0.0
+Mask R-CNN,PRETRAINED,custom_test,33,mirror-stuff,0.00222772266715765
+Mask R-CNN,PRETRAINED,custom_test,34,mouse,0.0
+Mask R-CNN,PRETRAINED,custom_test,35,oven,-1.0
+Mask R-CNN,PRETRAINED,custom_test,36,pan,0.0
+Mask R-CNN,PRETRAINED,custom_test,37,paper,-1.0
+Mask R-CNN,PRETRAINED,custom_test,38,paper-merged,-1.0
+Mask R-CNN,PRETRAINED,custom_test,39,person,-1.0
+Mask R-CNN,PRETRAINED,custom_test,40,pillow,0.1694389432668686
+Mask R-CNN,PRETRAINED,custom_test,41,plate,0.10099010169506073
+Mask R-CNN,PRETRAINED,custom_test,42,plug,-1.0
+Mask R-CNN,PRETRAINED,custom_test,43,potted plant,-1.0
+Mask R-CNN,PRETRAINED,custom_test,44,refrigerator,0.0
+Mask R-CNN,PRETRAINED,custom_test,45,remote,-1.0
+Mask R-CNN,PRETRAINED,custom_test,46,rug-merged,0.0
+Mask R-CNN,PRETRAINED,custom_test,49,shelf,0.0
+Mask R-CNN,PRETRAINED,custom_test,50,sink,0.08290429413318634
+Mask R-CNN,PRETRAINED,custom_test,51,spoon,0.0
+Mask R-CNN,PRETRAINED,custom_test,52,st-,-1.0
+Mask R-CNN,PRETRAINED,custom_test,53,stairs,-1.0
+Mask R-CNN,PRETRAINED,custom_test,54,stove-merged,-1.0
+Mask R-CNN,PRETRAINED,custom_test,55,table-merged,0.01464188750833273
+Mask R-CNN,PRETRAINED,custom_test,57,toaster,0.0
+Mask R-CNN,PRETRAINED,custom_test,58,toilet,0.0
+Mask R-CNN,PRETRAINED,custom_test,60,towel,0.01683168299496174
+Mask R-CNN,PRETRAINED,custom_test,61,toy,-1.0
+Mask R-CNN,PRETRAINED,custom_test,62,trash-bin,0.12815295159816742
+Mask R-CNN,PRETRAINED,custom_test,64,tv,-1.0
+Mask R-CNN,PRETRAINED,custom_test,65,vase,-1.0
+Mask R-CNN,PRETRAINED,custom_test,66,wall,0.0
+Mask R-CNN,PRETRAINED,custom_test,67,wall-brick,-1.0
+Mask R-CNN,PRETRAINED,custom_test,68,wall-other-merged,-1.0
+Mask R-CNN,PRETRAINED,custom_test,69,wall-stone,-1.0
+Mask R-CNN,PRETRAINED,custom_test,70,wall-tile,0.004950494971126318
+Mask R-CNN,PRETRAINED,custom_test,71,wall-wood,-1.0
+Mask R-CNN,PRETRAINED,custom_test,72,wallet,0.0
+Mask R-CNN,PRETRAINED,custom_test,73,window-blind,0.0
+Mask R-CNN,PRETRAINED,custom_test,74,window-other,0.1337275356054306
+Mask R-CNN,SCRATCH,official_test,1,backpack,0.0
+Mask R-CNN,SCRATCH,official_test,2,bed,9.830726776272058e-05
+Mask R-CNN,SCRATCH,official_test,3,blanket,0.0
+Mask R-CNN,SCRATCH,official_test,4,book,0.0
+Mask R-CNN,SCRATCH,official_test,5,bottle,0.00016164881526492536
+Mask R-CNN,SCRATCH,official_test,6,bowl,0.0002750275016296655
+Mask R-CNN,SCRATCH,official_test,7,box,0.0
+Mask R-CNN,SCRATCH,official_test,8,cabinet-merged,0.0004794813576154411
+Mask R-CNN,SCRATCH,official_test,9,cardboard,0.0
+Mask R-CNN,SCRATCH,official_test,10,ceiling-merged,0.010904455557465553
+Mask R-CNN,SCRATCH,official_test,11,cell phone,0.0
+Mask R-CNN,SCRATCH,official_test,12,chair,0.011804649606347084
+Mask R-CNN,SCRATCH,official_test,13,clock,0.0
+Mask R-CNN,SCRATCH,official_test,14,couch,0.0
+Mask R-CNN,SCRATCH,official_test,15,counter,9.264698019251227e-05
+Mask R-CNN,SCRATCH,official_test,16,cup,0.0
+Mask R-CNN,SCRATCH,official_test,17,curtain,0.0
+Mask R-CNN,SCRATCH,official_test,18,dining table,0.0
+Mask R-CNN,SCRATCH,official_test,19,door-stuff,0.0012677271151915193
+Mask R-CNN,SCRATCH,official_test,20,fire-extinguisher,0.07317085564136505
+Mask R-CNN,SCRATCH,official_test,21,floor-other-merged,0.019426314160227776
+Mask R-CNN,SCRATCH,official_test,22,floor-wood,0.005134061444550753
+Mask R-CNN,SCRATCH,official_test,23,flower,0.0
+Mask R-CNN,SCRATCH,official_test,24,food-other-merged,0.017567628994584084
+Mask R-CNN,SCRATCH,official_test,25,fork,0.0
+Mask R-CNN,SCRATCH,official_test,26,hair drier,0.0
+Mask R-CNN,SCRATCH,official_test,27,handbag,0.0
+Mask R-CNN,SCRATCH,official_test,28,keyboard,0.0
+Mask R-CNN,SCRATCH,official_test,29,knife,0.0
+Mask R-CNN,SCRATCH,official_test,30,laptop,0.0
+Mask R-CNN,SCRATCH,official_test,31,light,0.0003150315023958683
+Mask R-CNN,SCRATCH,official_test,32,microwave,0.0
+Mask R-CNN,SCRATCH,official_test,33,mirror-stuff,0.0
+Mask R-CNN,SCRATCH,official_test,34,mouse,0.0
+Mask R-CNN,SCRATCH,official_test,35,oven,0.0
+Mask R-CNN,SCRATCH,official_test,36,pan,0.0007009024848230183
+Mask R-CNN,SCRATCH,official_test,37,paper,0.0
+Mask R-CNN,SCRATCH,official_test,38,paper-merged,0.0
+Mask R-CNN,SCRATCH,official_test,39,person,0.00019561349472496659
+Mask R-CNN,SCRATCH,official_test,40,pillow,0.0
+Mask R-CNN,SCRATCH,official_test,41,plate,0.0004950495203956962
+Mask R-CNN,SCRATCH,official_test,42,plug,0.0008193922694772482
+Mask R-CNN,SCRATCH,official_test,43,potted plant,0.0024896657560020685
+Mask R-CNN,SCRATCH,official_test,44,refrigerator,0.0
+Mask R-CNN,SCRATCH,official_test,46,rug-merged,0.000393131107557565
+Mask R-CNN,SCRATCH,official_test,47,scissor,0.0
+Mask R-CNN,SCRATCH,official_test,48,scissors,0.0
+Mask R-CNN,SCRATCH,official_test,50,sink,0.0
+Mask R-CNN,SCRATCH,official_test,51,spoon,0.0
+Mask R-CNN,SCRATCH,official_test,53,stairs,0.0005346215912140906
+Mask R-CNN,SCRATCH,official_test,54,stove-merged,0.00020591575594153255
+Mask R-CNN,SCRATCH,official_test,55,table-merged,0.009670393541455269
+Mask R-CNN,SCRATCH,official_test,56,teddy bear,0.0
+Mask R-CNN,SCRATCH,official_test,57,toaster,0.0
+Mask R-CNN,SCRATCH,official_test,58,toilet,0.0
+Mask R-CNN,SCRATCH,official_test,59,toothbrush,0.0
+Mask R-CNN,SCRATCH,official_test,60,towel,0.0
+Mask R-CNN,SCRATCH,official_test,61,toy,3.54109397449065e-05
+Mask R-CNN,SCRATCH,official_test,62,trash-bin,0.0004453732690308243
+Mask R-CNN,SCRATCH,official_test,64,tv,0.0
+Mask R-CNN,SCRATCH,official_test,65,vase,0.0
+Mask R-CNN,SCRATCH,official_test,67,wall-brick,7.500749779865146e-05
+Mask R-CNN,SCRATCH,official_test,68,wall-other-merged,0.022798830643296242
+Mask R-CNN,SCRATCH,official_test,69,wall-stone,0.0
+Mask R-CNN,SCRATCH,official_test,70,wall-tile,0.0003427800547797233
+Mask R-CNN,SCRATCH,official_test,71,wall-wood,0.0
+Mask R-CNN,SCRATCH,official_test,72,wallet,0.0257601048797369
+Mask R-CNN,SCRATCH,official_test,73,window-blind,0.01892579346895218
+Mask R-CNN,SCRATCH,official_test,74,window-other,0.02736634388566017
+Mask R-CNN,SCRATCH,custom_test,1,backpack,0.0
+Mask R-CNN,SCRATCH,custom_test,2,bed,0.0
+Mask R-CNN,SCRATCH,custom_test,3,blanket,0.0
+Mask R-CNN,SCRATCH,custom_test,4,book,0.0
+Mask R-CNN,SCRATCH,custom_test,5,bottle,0.0
+Mask R-CNN,SCRATCH,custom_test,6,bowl,-1.0
+Mask R-CNN,SCRATCH,custom_test,7,box,0.001634526182897389
+Mask R-CNN,SCRATCH,custom_test,8,cabinet-merged,0.004410441033542156
+Mask R-CNN,SCRATCH,custom_test,10,ceiling-merged,0.0
+Mask R-CNN,SCRATCH,custom_test,12,chair,0.0
+Mask R-CNN,SCRATCH,custom_test,13,clock,0.0
+Mask R-CNN,SCRATCH,custom_test,14,couch,-1.0
+Mask R-CNN,SCRATCH,custom_test,15,counter,0.0
+Mask R-CNN,SCRATCH,custom_test,16,cup,0.0
+Mask R-CNN,SCRATCH,custom_test,17,curtain,0.0
+Mask R-CNN,SCRATCH,custom_test,19,door-stuff,0.0
+Mask R-CNN,SCRATCH,custom_test,20,fire-extinguisher,-1.0
+Mask R-CNN,SCRATCH,custom_test,21,floor-other-merged,0.00296296295709908
+Mask R-CNN,SCRATCH,custom_test,22,floor-wood,-1.0
+Mask R-CNN,SCRATCH,custom_test,23,flower,0.0
+Mask R-CNN,SCRATCH,custom_test,24,food-other-merged,0.0
+Mask R-CNN,SCRATCH,custom_test,27,handbag,0.0
+Mask R-CNN,SCRATCH,custom_test,28,keyboard,0.0
+Mask R-CNN,SCRATCH,custom_test,30,laptop,0.0
+Mask R-CNN,SCRATCH,custom_test,31,light,0.0
+Mask R-CNN,SCRATCH,custom_test,32,microwave,0.0
+Mask R-CNN,SCRATCH,custom_test,33,mirror-stuff,0.0
+Mask R-CNN,SCRATCH,custom_test,34,mouse,0.0
+Mask R-CNN,SCRATCH,custom_test,36,pan,0.0
+Mask R-CNN,SCRATCH,custom_test,37,paper,-1.0
+Mask R-CNN,SCRATCH,custom_test,39,person,-1.0
+Mask R-CNN,SCRATCH,custom_test,40,pillow,0.0
+Mask R-CNN,SCRATCH,custom_test,41,plate,0.0
+Mask R-CNN,SCRATCH,custom_test,42,plug,-1.0
+Mask R-CNN,SCRATCH,custom_test,43,potted plant,-1.0
+Mask R-CNN,SCRATCH,custom_test,44,refrigerator,0.0
+Mask R-CNN,SCRATCH,custom_test,46,rug-merged,0.0
+Mask R-CNN,SCRATCH,custom_test,49,shelf,0.0
+Mask R-CNN,SCRATCH,custom_test,50,sink,0.0
+Mask R-CNN,SCRATCH,custom_test,51,spoon,0.0
+Mask R-CNN,SCRATCH,custom_test,53,stairs,-1.0
+Mask R-CNN,SCRATCH,custom_test,54,stove-merged,-1.0
+Mask R-CNN,SCRATCH,custom_test,55,table-merged,0.0003005407052114606
+Mask R-CNN,SCRATCH,custom_test,57,toaster,0.0
+Mask R-CNN,SCRATCH,custom_test,58,toilet,0.0
+Mask R-CNN,SCRATCH,custom_test,60,towel,0.0
+Mask R-CNN,SCRATCH,custom_test,61,toy,-1.0
+Mask R-CNN,SCRATCH,custom_test,62,trash-bin,0.0
+Mask R-CNN,SCRATCH,custom_test,66,wall,0.0
+Mask R-CNN,SCRATCH,custom_test,67,wall-brick,-1.0
+Mask R-CNN,SCRATCH,custom_test,68,wall-other-merged,-1.0
+Mask R-CNN,SCRATCH,custom_test,70,wall-tile,0.0
+Mask R-CNN,SCRATCH,custom_test,71,wall-wood,-1.0
+Mask R-CNN,SCRATCH,custom_test,72,wallet,0.0
+Mask R-CNN,SCRATCH,custom_test,73,window-blind,0.05000000074505806
+Mask R-CNN,SCRATCH,custom_test,74,window-other,0.0006457167328335345
+Mask2Former,PRETRAINED,official_test,1,backpack,0.0
+Mask2Former,PRETRAINED,official_test,2,bed,0.0011734507279470563
+Mask2Former,PRETRAINED,official_test,3,blanket,0.0
+Mask2Former,PRETRAINED,official_test,4,book,0.047359123826026917
+Mask2Former,PRETRAINED,official_test,5,bottle,0.05886063724756241
+Mask2Former,PRETRAINED,official_test,6,bowl,0.0
+Mask2Former,PRETRAINED,official_test,7,box,0.0
+Mask2Former,PRETRAINED,official_test,8,cabinet-merged,0.003488920396193862
+Mask2Former,PRETRAINED,official_test,9,cardboard,0.0
+Mask2Former,PRETRAINED,official_test,10,ceiling-merged,0.20388585329055786
+Mask2Former,PRETRAINED,official_test,11,cell phone,0.02673267386853695
+Mask2Former,PRETRAINED,official_test,12,chair,0.19130991399288177
+Mask2Former,PRETRAINED,official_test,13,clock,0.0
+Mask2Former,PRETRAINED,official_test,14,couch,0.017197897657752037
+Mask2Former,PRETRAINED,official_test,15,counter,0.011624019593000412
+Mask2Former,PRETRAINED,official_test,16,cup,0.053930021822452545
+Mask2Former,PRETRAINED,official_test,17,curtain,0.0
+Mask2Former,PRETRAINED,official_test,18,dining table,0.0
+Mask2Former,PRETRAINED,official_test,19,door-stuff,0.0
+Mask2Former,PRETRAINED,official_test,20,fire-extinguisher,0.0
+Mask2Former,PRETRAINED,official_test,21,floor-other-merged,0.16721667349338531
+Mask2Former,PRETRAINED,official_test,22,floor-wood,0.25086650252342224
+Mask2Former,PRETRAINED,official_test,23,flower,0.0
+Mask2Former,PRETRAINED,official_test,24,food-other-merged,0.04601685702800751
+Mask2Former,PRETRAINED,official_test,25,fork,0.0
+Mask2Former,PRETRAINED,official_test,26,hair drier,0.0
+Mask2Former,PRETRAINED,official_test,27,handbag,0.0
+Mask2Former,PRETRAINED,official_test,28,keyboard,0.0
+Mask2Former,PRETRAINED,official_test,29,knife,0.0
+Mask2Former,PRETRAINED,official_test,30,laptop,0.031683169305324554
+Mask2Former,PRETRAINED,official_test,31,light,0.004097697790712118
+Mask2Former,PRETRAINED,official_test,32,microwave,0.0
+Mask2Former,PRETRAINED,official_test,33,mirror-stuff,0.0
+Mask2Former,PRETRAINED,official_test,34,mouse,0.0
+Mask2Former,PRETRAINED,official_test,35,oven,0.0
+Mask2Former,PRETRAINED,official_test,36,pan,0.2058381587266922
+Mask2Former,PRETRAINED,official_test,37,paper,0.0
+Mask2Former,PRETRAINED,official_test,38,paper-merged,0.0
+Mask2Former,PRETRAINED,official_test,39,person,0.21370381116867065
+Mask2Former,PRETRAINED,official_test,40,pillow,0.04591329023241997
+Mask2Former,PRETRAINED,official_test,41,plate,0.06061427667737007
+Mask2Former,PRETRAINED,official_test,42,plug,0.02112211287021637
+Mask2Former,PRETRAINED,official_test,43,potted plant,0.277356892824173
+Mask2Former,PRETRAINED,official_test,44,refrigerator,0.0
+Mask2Former,PRETRAINED,official_test,45,remote,-1.0
+Mask2Former,PRETRAINED,official_test,46,rug-merged,0.03907017037272453
+Mask2Former,PRETRAINED,official_test,47,scissor,0.0
+Mask2Former,PRETRAINED,official_test,48,scissors,0.0
+Mask2Former,PRETRAINED,official_test,50,sink,0.039603959769010544
+Mask2Former,PRETRAINED,official_test,51,spoon,0.018805498257279396
+Mask2Former,PRETRAINED,official_test,52,st-,-1.0
+Mask2Former,PRETRAINED,official_test,53,stairs,0.01632091775536537
+Mask2Former,PRETRAINED,official_test,54,stove-merged,0.0802810862660408
+Mask2Former,PRETRAINED,official_test,55,table-merged,0.07748817652463913
+Mask2Former,PRETRAINED,official_test,56,teddy bear,0.0
+Mask2Former,PRETRAINED,official_test,57,toaster,0.0
+Mask2Former,PRETRAINED,official_test,58,toilet,0.0356435626745224
+Mask2Former,PRETRAINED,official_test,59,toothbrush,0.0
+Mask2Former,PRETRAINED,official_test,60,towel,0.0
+Mask2Former,PRETRAINED,official_test,61,toy,0.0236692912876606
+Mask2Former,PRETRAINED,official_test,62,trash-bin,0.03720996901392937
+Mask2Former,PRETRAINED,official_test,64,tv,0.054950494319200516
+Mask2Former,PRETRAINED,official_test,65,vase,0.023762376978993416
+Mask2Former,PRETRAINED,official_test,66,wall,-1.0
+Mask2Former,PRETRAINED,official_test,67,wall-brick,0.005476066377013922
+Mask2Former,PRETRAINED,official_test,68,wall-other-merged,0.08618100732564926
+Mask2Former,PRETRAINED,official_test,69,wall-stone,0.0
+Mask2Former,PRETRAINED,official_test,70,wall-tile,0.0
+Mask2Former,PRETRAINED,official_test,71,wall-wood,0.006110610906034708
+Mask2Former,PRETRAINED,official_test,72,wallet,0.16633664071559906
+Mask2Former,PRETRAINED,official_test,73,window-blind,0.0026092459447681904
+Mask2Former,PRETRAINED,official_test,74,window-other,0.023954197764396667
+Mask2Former,PRETRAINED,custom_test,1,backpack,0.0
+Mask2Former,PRETRAINED,custom_test,2,bed,0.0
+Mask2Former,PRETRAINED,custom_test,3,blanket,0.0
+Mask2Former,PRETRAINED,custom_test,4,book,0.03029702976346016
+Mask2Former,PRETRAINED,custom_test,5,bottle,0.023762376978993416
+Mask2Former,PRETRAINED,custom_test,6,bowl,-1.0
+Mask2Former,PRETRAINED,custom_test,7,box,0.0
+Mask2Former,PRETRAINED,custom_test,8,cabinet-merged,0.0
+Mask2Former,PRETRAINED,custom_test,10,ceiling-merged,1.0
+Mask2Former,PRETRAINED,custom_test,12,chair,0.06930693238973618
+Mask2Former,PRETRAINED,custom_test,13,clock,0.0
+Mask2Former,PRETRAINED,custom_test,15,counter,0.0
+Mask2Former,PRETRAINED,custom_test,16,cup,0.0
+Mask2Former,PRETRAINED,custom_test,17,curtain,0.0
+Mask2Former,PRETRAINED,custom_test,19,door-stuff,0.10396039485931396
+Mask2Former,PRETRAINED,custom_test,20,fire-extinguisher,-1.0
+Mask2Former,PRETRAINED,custom_test,21,floor-other-merged,0.0
+Mask2Former,PRETRAINED,custom_test,22,floor-wood,-1.0
+Mask2Former,PRETRAINED,custom_test,23,flower,0.0
+Mask2Former,PRETRAINED,custom_test,24,food-other-merged,0.0
+Mask2Former,PRETRAINED,custom_test,27,handbag,0.0
+Mask2Former,PRETRAINED,custom_test,28,keyboard,0.0
+Mask2Former,PRETRAINED,custom_test,30,laptop,0.16633664071559906
+Mask2Former,PRETRAINED,custom_test,31,light,0.0
+Mask2Former,PRETRAINED,custom_test,32,microwave,0.0
+Mask2Former,PRETRAINED,custom_test,33,mirror-stuff,0.0
+Mask2Former,PRETRAINED,custom_test,34,mouse,0.0
+Mask2Former,PRETRAINED,custom_test,35,oven,-1.0
+Mask2Former,PRETRAINED,custom_test,36,pan,0.30000001192092896
+Mask2Former,PRETRAINED,custom_test,37,paper,-1.0
+Mask2Former,PRETRAINED,custom_test,39,person,-1.0
+Mask2Former,PRETRAINED,custom_test,40,pillow,0.037029702216386795
+Mask2Former,PRETRAINED,custom_test,41,plate,0.35148516297340393
+Mask2Former,PRETRAINED,custom_test,42,plug,-1.0
+Mask2Former,PRETRAINED,custom_test,43,potted plant,-1.0
+Mask2Former,PRETRAINED,custom_test,44,refrigerator,0.0
+Mask2Former,PRETRAINED,custom_test,45,remote,-1.0
+Mask2Former,PRETRAINED,custom_test,46,rug-merged,0.0
+Mask2Former,PRETRAINED,custom_test,49,shelf,0.0
+Mask2Former,PRETRAINED,custom_test,50,sink,0.0
+Mask2Former,PRETRAINED,custom_test,51,spoon,0.0
+Mask2Former,PRETRAINED,custom_test,53,stairs,-1.0
+Mask2Former,PRETRAINED,custom_test,54,stove-merged,-1.0
+Mask2Former,PRETRAINED,custom_test,55,table-merged,0.0018278751522302628
+Mask2Former,PRETRAINED,custom_test,57,toaster,0.0
+Mask2Former,PRETRAINED,custom_test,58,toilet,0.0
+Mask2Former,PRETRAINED,custom_test,60,towel,0.0
+Mask2Former,PRETRAINED,custom_test,61,toy,-1.0
+Mask2Former,PRETRAINED,custom_test,62,trash-bin,0.228910893201828
+Mask2Former,PRETRAINED,custom_test,66,wall,0.0
+Mask2Former,PRETRAINED,custom_test,67,wall-brick,-1.0
+Mask2Former,PRETRAINED,custom_test,68,wall-other-merged,-1.0
+Mask2Former,PRETRAINED,custom_test,70,wall-tile,0.0
+Mask2Former,PRETRAINED,custom_test,71,wall-wood,-1.0
+Mask2Former,PRETRAINED,custom_test,72,wallet,0.0
+Mask2Former,PRETRAINED,custom_test,73,window-blind,0.0
+Mask2Former,PRETRAINED,custom_test,74,window-other,0.07425742596387863
+Mask2Former,SCRATCH,official_test,1,backpack,0.0
+Mask2Former,SCRATCH,official_test,2,bed,0.0
+Mask2Former,SCRATCH,official_test,3,blanket,0.0
+Mask2Former,SCRATCH,official_test,4,book,0.0
+Mask2Former,SCRATCH,official_test,5,bottle,0.0
+Mask2Former,SCRATCH,official_test,6,bowl,0.0
+Mask2Former,SCRATCH,official_test,7,box,0.0
+Mask2Former,SCRATCH,official_test,8,cabinet-merged,0.0
+Mask2Former,SCRATCH,official_test,9,cardboard,0.0
+Mask2Former,SCRATCH,official_test,10,ceiling-merged,0.0
+Mask2Former,SCRATCH,official_test,11,cell phone,0.0
+Mask2Former,SCRATCH,official_test,12,chair,0.0
+Mask2Former,SCRATCH,official_test,13,clock,0.0
+Mask2Former,SCRATCH,official_test,14,couch,0.0
+Mask2Former,SCRATCH,official_test,15,counter,0.0
+Mask2Former,SCRATCH,official_test,16,cup,0.0
+Mask2Former,SCRATCH,official_test,17,curtain,0.0
+Mask2Former,SCRATCH,official_test,18,dining table,0.0
+Mask2Former,SCRATCH,official_test,19,door-stuff,0.0
+Mask2Former,SCRATCH,official_test,20,fire-extinguisher,0.0
+Mask2Former,SCRATCH,official_test,21,floor-other-merged,0.0001079323046724312
+Mask2Former,SCRATCH,official_test,22,floor-wood,7.616146467626095e-05
+Mask2Former,SCRATCH,official_test,23,flower,0.0
+Mask2Former,SCRATCH,official_test,24,food-other-merged,0.00011881188402185217
+Mask2Former,SCRATCH,official_test,25,fork,0.0
+Mask2Former,SCRATCH,official_test,26,hair drier,0.0
+Mask2Former,SCRATCH,official_test,27,handbag,0.0
+Mask2Former,SCRATCH,official_test,28,keyboard,0.0
+Mask2Former,SCRATCH,official_test,29,knife,0.0
+Mask2Former,SCRATCH,official_test,30,laptop,0.0
+Mask2Former,SCRATCH,official_test,31,light,0.0
+Mask2Former,SCRATCH,official_test,32,microwave,0.0
+Mask2Former,SCRATCH,official_test,33,mirror-stuff,0.0
+Mask2Former,SCRATCH,official_test,34,mouse,0.0
+Mask2Former,SCRATCH,official_test,35,oven,0.0
+Mask2Former,SCRATCH,official_test,36,pan,0.0
+Mask2Former,SCRATCH,official_test,37,paper,0.0
+Mask2Former,SCRATCH,official_test,38,paper-merged,0.0
+Mask2Former,SCRATCH,official_test,39,person,0.0
+Mask2Former,SCRATCH,official_test,40,pillow,0.0
+Mask2Former,SCRATCH,official_test,41,plate,0.0
+Mask2Former,SCRATCH,official_test,42,plug,0.0
+Mask2Former,SCRATCH,official_test,43,potted plant,0.0
+Mask2Former,SCRATCH,official_test,44,refrigerator,0.0
+Mask2Former,SCRATCH,official_test,46,rug-merged,0.0
+Mask2Former,SCRATCH,official_test,47,scissor,0.0
+Mask2Former,SCRATCH,official_test,48,scissors,0.0
+Mask2Former,SCRATCH,official_test,50,sink,0.0
+Mask2Former,SCRATCH,official_test,51,spoon,0.0
+Mask2Former,SCRATCH,official_test,53,stairs,0.0
+Mask2Former,SCRATCH,official_test,54,stove-merged,0.0
+Mask2Former,SCRATCH,official_test,55,table-merged,5.580899232882075e-05
+Mask2Former,SCRATCH,official_test,56,teddy bear,0.0
+Mask2Former,SCRATCH,official_test,57,toaster,0.0
+Mask2Former,SCRATCH,official_test,58,toilet,0.0
+Mask2Former,SCRATCH,official_test,59,toothbrush,0.0
+Mask2Former,SCRATCH,official_test,60,towel,0.0
+Mask2Former,SCRATCH,official_test,61,toy,0.0
+Mask2Former,SCRATCH,official_test,62,trash-bin,0.0
+Mask2Former,SCRATCH,official_test,64,tv,0.0
+Mask2Former,SCRATCH,official_test,65,vase,0.0
+Mask2Former,SCRATCH,official_test,67,wall-brick,0.0
+Mask2Former,SCRATCH,official_test,68,wall-other-merged,0.0009056468261405826
+Mask2Former,SCRATCH,official_test,69,wall-stone,0.0
+Mask2Former,SCRATCH,official_test,70,wall-tile,0.0
+Mask2Former,SCRATCH,official_test,71,wall-wood,0.0
+Mask2Former,SCRATCH,official_test,72,wallet,0.0028097403701394796
+Mask2Former,SCRATCH,official_test,73,window-blind,0.0
+Mask2Former,SCRATCH,official_test,74,window-other,0.0
+Mask2Former,SCRATCH,custom_test,1,backpack,0.0
+Mask2Former,SCRATCH,custom_test,2,bed,0.0
+Mask2Former,SCRATCH,custom_test,3,blanket,0.0
+Mask2Former,SCRATCH,custom_test,4,book,0.0
+Mask2Former,SCRATCH,custom_test,5,bottle,0.0
+Mask2Former,SCRATCH,custom_test,7,box,0.0
+Mask2Former,SCRATCH,custom_test,8,cabinet-merged,0.0
+Mask2Former,SCRATCH,custom_test,10,ceiling-merged,0.0
+Mask2Former,SCRATCH,custom_test,12,chair,0.0
+Mask2Former,SCRATCH,custom_test,13,clock,0.0
+Mask2Former,SCRATCH,custom_test,15,counter,0.0
+Mask2Former,SCRATCH,custom_test,16,cup,0.0
+Mask2Former,SCRATCH,custom_test,17,curtain,0.0
+Mask2Former,SCRATCH,custom_test,19,door-stuff,0.0
+Mask2Former,SCRATCH,custom_test,21,floor-other-merged,0.0
+Mask2Former,SCRATCH,custom_test,22,floor-wood,-1.0
+Mask2Former,SCRATCH,custom_test,23,flower,0.0
+Mask2Former,SCRATCH,custom_test,24,food-other-merged,0.0
+Mask2Former,SCRATCH,custom_test,27,handbag,0.0
+Mask2Former,SCRATCH,custom_test,28,keyboard,0.0
+Mask2Former,SCRATCH,custom_test,30,laptop,0.0
+Mask2Former,SCRATCH,custom_test,31,light,0.0
+Mask2Former,SCRATCH,custom_test,32,microwave,0.0
+Mask2Former,SCRATCH,custom_test,33,mirror-stuff,0.0
+Mask2Former,SCRATCH,custom_test,34,mouse,0.0
+Mask2Former,SCRATCH,custom_test,36,pan,0.0
+Mask2Former,SCRATCH,custom_test,40,pillow,0.0
+Mask2Former,SCRATCH,custom_test,41,plate,0.0
+Mask2Former,SCRATCH,custom_test,44,refrigerator,0.0
+Mask2Former,SCRATCH,custom_test,46,rug-merged,0.0
+Mask2Former,SCRATCH,custom_test,49,shelf,0.0
+Mask2Former,SCRATCH,custom_test,50,sink,0.0
+Mask2Former,SCRATCH,custom_test,51,spoon,0.0
+Mask2Former,SCRATCH,custom_test,53,stairs,-1.0
+Mask2Former,SCRATCH,custom_test,55,table-merged,0.0
+Mask2Former,SCRATCH,custom_test,57,toaster,0.0
+Mask2Former,SCRATCH,custom_test,58,toilet,0.0
+Mask2Former,SCRATCH,custom_test,60,towel,0.0
+Mask2Former,SCRATCH,custom_test,62,trash-bin,0.0
+Mask2Former,SCRATCH,custom_test,66,wall,0.0
+Mask2Former,SCRATCH,custom_test,68,wall-other-merged,-1.0
+Mask2Former,SCRATCH,custom_test,70,wall-tile,0.0
+Mask2Former,SCRATCH,custom_test,72,wallet,0.0
+Mask2Former,SCRATCH,custom_test,73,window-blind,0.0
+Mask2Former,SCRATCH,custom_test,74,window-other,0.0
