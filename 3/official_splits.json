@@ -1,0 +1,5 @@
+{
+  "train": "/content/instance_segmentation_nrp4/official_dataset/coco/train/_annotations.coco.json",
+  "valid": "/content/instance_segmentation_nrp4/official_dataset/coco/valid/_annotations.coco.json",
+  "official_test": "/content/instance_segmentation_nrp4/official_dataset/coco/test/_annotations.coco.json"
+}

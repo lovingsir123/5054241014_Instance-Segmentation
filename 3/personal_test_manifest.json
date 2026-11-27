@@ -1,0 +1,8 @@
+{
+  "images": 40,
+  "source": [
+    "/content/drive/MyDrive/Independent Objects in Photos.v1-40-annotated-photos-for-coco-export.coco/test/_annotations.coco.json",
+    "/content/drive/MyDrive/Independent Objects in Photos.v1-40-annotated-photos-for-coco-export.coco/train/_annotations.coco.json",
+    "/content/drive/MyDrive/Independent Objects in Photos.v1-40-annotated-photos-for-coco-export.coco/valid/_annotations.coco.json"
+  ]
+}

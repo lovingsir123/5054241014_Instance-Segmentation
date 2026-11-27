@@ -1,0 +1,501 @@
+{
+  "_meta": {
+    "version": 2,
+    "model": "Mask2Former",
+    "condition": "scratch",
+    "dataset": "custom_test",
+    "images": 40,
+    "classes": [
+      "backpack",
+      "bed",
+      "blanket",
+      "book",
+      "bottle",
+      "bowl",
+      "box",
+      "cabinet-merged",
+      "cardboard",
+      "ceiling-merged",
+      "cell phone",
+      "chair",
+      "clock",
+      "couch",
+      "counter",
+      "cup",
+      "curtain",
+      "dining table",
+      "door-stuff",
+      "fire-extinguisher",
+      "floor-other-merged",
+      "floor-wood",
+      "flower",
+      "food-other-merged",
+      "fork",
+      "hair drier",
+      "handbag",
+      "keyboard",
+      "knife",
+      "laptop",
+      "light",
+      "microwave",
+      "mirror-stuff",
+      "mouse",
+      "oven",
+      "pan",
+      "paper",
+      "paper-merged",
+      "person",
+      "pillow",
+      "plate",
+      "plug",
+      "potted plant",
+      "refrigerator",
+      "remote",
+      "rug-merged",
+      "scissor",
+      "scissors",
+      "shelf",
+      "sink",
+      "spoon",
+      "st-",
+      "stairs",
+      "stove-merged",
+      "table-merged",
+      "teddy bear",
+      "toaster",
+      "toilet",
+      "toothbrush",
+      "towel",
+      "toy",
+      "trash-bin",
+      "tree-merged",
+      "tv",
+      "vase",
+      "wall",
+      "wall-brick",
+      "wall-other-merged",
+      "wall-stone",
+      "wall-tile",
+      "wall-wood",
+      "wallet",
+      "window-blind",
+      "window-other"
+    ],
+    "checkpoint": [
+      {
+        "path": "config.json",
+        "size": 78917,
+        "mtime": 1795755921000000000
+      },
+      {
+        "path": "model.safetensors",
+        "size": 189765912,
+        "mtime": 1795755924000000000
+      },
+      {
+        "path": "preprocessor_config.json",
+        "size": 545,
+        "mtime": 1795755924000000000
+      }
+    ],
+    "annotations": [
+      {
+        "path": "/content/drive/MyDrive/Independent Objects in Photos.v1-40-annotated-photos-for-coco-export.coco/test/_annotations.coco.json",
+        "size": 15246,
+        "mtime": 1795632004000000000
+      },
+      {
+        "path": "/content/drive/MyDrive/Independent Objects in Photos.v1-40-annotated-photos-for-coco-export.coco/train/_annotations.coco.json",
+        "size": 132347,
+        "mtime": 1795632004000000000
+      },
+      {
+        "path": "/content/drive/MyDrive/Independent Objects in Photos.v1-40-annotated-photos-for-coco-export.coco/valid/_annotations.coco.json",
+        "size": 38734,
+        "mtime": 1795632004000000000
+      }
+    ]
+  },
+  "summary": {
+    "map": 0.02454860962286705,
+    "map_50": 0.05068721157830068,
+    "map_75": 0.025603750851275604,
+    "images_evaluated": 40,
+    "evaluator": "pycocotools_COCOeval_segm_AP50-95_maxDets100",
+    "max_detections": 100,
+    "iou_thresholds": "0.50:0.05:0.95",
+    "metric_backend": "pycocotools",
+    "per_class_ap": [
+      {
+        "class_id": 1,
+        "class_name": "backpack",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 2,
+        "class_name": "bed",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 3,
+        "class_name": "blanket",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 4,
+        "class_name": "book",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 5,
+        "class_name": "bottle",
+        "mask_ap": 0.05504950495049504
+      },
+      {
+        "class_id": 6,
+        "class_name": "bowl",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 7,
+        "class_name": "box",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 8,
+        "class_name": "cabinet-merged",
+        "mask_ap": 0.03982398239823983
+      },
+      {
+        "class_id": 9,
+        "class_name": "cardboard",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 10,
+        "class_name": "ceiling-merged",
+        "mask_ap": 0.18000000000000002
+      },
+      {
+        "class_id": 11,
+        "class_name": "cell phone",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 12,
+        "class_name": "chair",
+        "mask_ap": 0.07202970297029702
+      },
+      {
+        "class_id": 13,
+        "class_name": "clock",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 14,
+        "class_name": "couch",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 15,
+        "class_name": "counter",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 16,
+        "class_name": "cup",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 17,
+        "class_name": "curtain",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 18,
+        "class_name": "dining table",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 19,
+        "class_name": "door-stuff",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 20,
+        "class_name": "fire-extinguisher",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 21,
+        "class_name": "floor-other-merged",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 22,
+        "class_name": "floor-wood",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 23,
+        "class_name": "flower",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 24,
+        "class_name": "food-other-merged",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 25,
+        "class_name": "fork",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 26,
+        "class_name": "hair drier",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 27,
+        "class_name": "handbag",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 28,
+        "class_name": "keyboard",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 29,
+        "class_name": "knife",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 30,
+        "class_name": "laptop",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 31,
+        "class_name": "light",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 32,
+        "class_name": "microwave",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 33,
+        "class_name": "mirror-stuff",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 34,
+        "class_name": "mouse",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 35,
+        "class_name": "oven",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 36,
+        "class_name": "pan",
+        "mask_ap": 0.35
+      },
+      {
+        "class_id": 37,
+        "class_name": "paper",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 38,
+        "class_name": "paper-merged",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 39,
+        "class_name": "person",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 40,
+        "class_name": "pillow",
+        "mask_ap": 0.05236523652365236
+      },
+      {
+        "class_id": 41,
+        "class_name": "plate",
+        "mask_ap": 0.05049504950495049
+      },
+      {
+        "class_id": 42,
+        "class_name": "plug",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 43,
+        "class_name": "potted plant",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 44,
+        "class_name": "refrigerator",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 45,
+        "class_name": "remote",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 46,
+        "class_name": "rug-merged",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 47,
+        "class_name": "scissor",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 48,
+        "class_name": "scissors",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 49,
+        "class_name": "shelf",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 50,
+        "class_name": "sink",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 51,
+        "class_name": "spoon",
+        "mask_ap": 0.008415841584158416
+      },
+      {
+        "class_id": 52,
+        "class_name": "st-",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 53,
+        "class_name": "stairs",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 54,
+        "class_name": "stove-merged",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 55,
+        "class_name": "table-merged",
+        "mask_ap": 0.07137713771377138
+      },
+      {
+        "class_id": 56,
+        "class_name": "teddy bear",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 57,
+        "class_name": "toaster",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 58,
+        "class_name": "toilet",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 59,
+        "class_name": "toothbrush",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 60,
+        "class_name": "towel",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 61,
+        "class_name": "toy",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 62,
+        "class_name": "trash-bin",
+        "mask_ap": 0.15148514851485143
+      },
+      {
+        "class_id": 63,
+        "class_name": "tree-merged",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 64,
+        "class_name": "tv",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 65,
+        "class_name": "vase",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 66,
+        "class_name": "wall",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 67,
+        "class_name": "wall-brick",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 68,
+        "class_name": "wall-other-merged",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 69,
+        "class_name": "wall-stone",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 70,
+        "class_name": "wall-tile",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 71,
+        "class_name": "wall-wood",
+        "mask_ap": NaN
+      },
+      {
+        "class_id": 72,
+        "class_name": "wallet",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 73,
+        "class_name": "window-blind",
+        "mask_ap": 0.0
+      },
+      {
+        "class_id": 74,
+        "class_name": "window-other",
+        "mask_ap": 0.0
+      }
+    ]
+  }
+}
